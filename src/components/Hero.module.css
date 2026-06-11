@@ -1,0 +1,61 @@
+.section { border-top: none !important; padding-top: 0 !important; }
+
+.hero {
+  display: flex; gap: 2.5rem; align-items: flex-start;
+  padding: 5rem 0 3.5rem;
+}
+
+.avatar {
+  width: 80px; height: 80px; border-radius: 50%;
+  border: 1.5px solid var(--accent);
+  flex-shrink: 0;
+  object-fit: cover;
+  object-position: center 15%;
+  box-shadow: 0 0 0 4px var(--accent-glow);
+  display: block;
+}
+
+.text h1 {
+  font-size: 30px; font-weight: 700;
+  letter-spacing: -0.025em;
+  margin-bottom: 6px;
+  color: var(--text);
+}
+
+.role {
+  display: flex; align-items: center; gap: 7px;
+  font-size: 13px; color: var(--text2);
+  margin-bottom: 14px; letter-spacing: 0.01em;
+}
+
+.dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 6px var(--green);
+  flex-shrink: 0;
+  animation: pulse 2.5s infinite;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
+.text p {
+  font-size: 14px; color: var(--text2);
+  max-width: 500px; line-height: 1.8;
+}
+
+.badges { display: flex; gap: 7px; flex-wrap: wrap; margin-top: 16px; }
+
+.badge {
+  font-size: 11px; padding: 3px 10px;
+  border-radius: 3px;
+  background: var(--accent-bg);
+  color: var(--accent2);
+  border: 1px solid var(--border);
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 600px) {
+  .hero { flex-direction: column; gap: 1.25rem; padding: 3rem 0 2rem; }
+}

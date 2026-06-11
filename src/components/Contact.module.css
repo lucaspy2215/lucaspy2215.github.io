@@ -1,0 +1,19 @@
+.links { display: flex; gap: 10px; flex-wrap: wrap; }
+.link {
+  display: flex; align-items: center; gap: 8px;
+  padding: 9px 18px;
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 13px; font-weight: 500;
+  color: var(--text2); text-decoration: none;
+  letter-spacing: 0.02em;
+  transition: all 0.15s;
+}
+.link i { font-size: 17px; }
+.link:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-bg);
+  text-decoration: none;
+}
